@@ -22,6 +22,19 @@ Analyzes 3 years of synthetic retail sales data (60,763 transactions) across 7 C
 
 ---
 
+## Dashboard Preview
+
+### Executive Summary
+![Executive Summary](sample_output/dashboard1.png)
+
+### Revenue Trends
+![Revenue Trends](sample_output/dashboard2.png)
+
+### Store & Product Performance
+![Store & Product Performance](sample_output/dashboard3.png)
+
+---
+
 ## Tech Stack
 
 | Layer | Tools |
