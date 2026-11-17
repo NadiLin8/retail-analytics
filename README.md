@@ -8,11 +8,12 @@ End to end retail analytics project analyzing 60,763 transactions across 7 Canad
 
 ### Key Findings
 
-- Eaton Centre generates 59% more revenue than the lowest performing store
-- Wellness is the top revenue category; Hair has the highest profit margin at 77.9%
-- Q4 accounts for approximately 35% of annual revenue — holiday season is the critical allocation window
-- Revenue has plateaued at roughly $607K per year — average order value stagnation is the primary driver
-- Weekday transactions slightly outperform weekends on average order value
+- $1.82M total revenue across the dataset with a 74.6% gross profit margin
+- Eaton Centre generates 59% more revenue than the lowest performing store despite both being Toronto locations
+- Wellness leads revenue ($559K); Hair has the highest profit margin at 77.9% — undermarketed relative to its profitability
+- Q4 accounts for approximately 35% of annual revenue — December transactions run at 2.2x baseline rate
+- Revenue has plateaued at roughly $607K per year with less than 0.1% YoY growth — average order value stagnation ($30 AOV unchanged) is the primary driver
+- Recommended actionable interventions: bundle promotions to lift AOV, pre holiday stocking by October, weekday loyalty programs, and a product mix review for underperforming locations
 
 ---
 
